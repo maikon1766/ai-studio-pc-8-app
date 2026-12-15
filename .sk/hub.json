@@ -1,0 +1,24 @@
+{
+  "titulo": "ai-studio-pc (8)",
+  "arquivo": "index.html",
+  "itens": [
+    {
+      "path": "app/index.html",
+      "nome": "AI Studio PC",
+      "desc": "",
+      "on": true,
+      "icone": "app/icons/icon-192.png"
+    },
+    {
+      "path": "electron/navegador.html",
+      "nome": "🌐 Navegador — Mini SK",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    }
+  ],
+  "sub": "",
+  "logo": "",
+  "tema": "dourado",
+  "links": []
+}
